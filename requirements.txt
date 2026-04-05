@@ -1,0 +1,8 @@
+google-api-python-client>=2.165.0
+google-auth-oauthlib>=1.2.1
+google-auth-httplib2>=0.2.0
+requests>=2.32.3
+beautifulsoup4>=4.13.3
+pypdf>=5.4.0
+slack_sdk>=3.34.0
+python-dateutil>=2.9.0

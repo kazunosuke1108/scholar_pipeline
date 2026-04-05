@@ -1,0 +1,15 @@
+name: scholar-pipeline
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - requests
+  - beautifulsoup4
+  - pypdf
+  - python-dateutil
+  - pip:
+      - google-api-python-client>=2.165.0
+      - google-auth-oauthlib>=1.2.1
+      - google-auth-httplib2>=0.2.0
+      - slack_sdk>=3.34.0
